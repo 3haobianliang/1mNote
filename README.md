@@ -33,3 +33,12 @@
 
 欢迎在 [Issues](https://github.com/3haobianliang/1mNote/issues) 反馈问题。请注明软件版本、Windows 版本和复现步骤，避免上传私人笔记或含敏感信息的截图。
 
+## 🌶️ 打赏作者
+
+如果 1mNote 帮到了你，欢迎给项目点个 ⭐ Star，或者请我吃个辣条！
+
+<p align="center">
+  <img src="assets/wechat.png" alt="微信打赏码" width="300">
+</p>
+
+1mNote 免费使用，打赏完全自愿。谢谢你的支持！
